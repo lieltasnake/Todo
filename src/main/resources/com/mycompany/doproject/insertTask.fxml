@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.doproject.InsertTaskController">
+    <children>
+        <TextField fx:id="titleField" layoutX="100.0" layoutY="84.0" />
+        <TextField fx:id="locationField" layoutX="100.0" layoutY="115.0" />
+        <TextArea fx:id="notesArea" layoutX="100.0" layoutY="166.0" prefHeight="106.0" prefWidth="149.0" />
+        <DatePicker fx:id="datePicker" layoutX="333.0" layoutY="71.0" promptText="Select date" />
+
+        <Label layoutX="28.0" layoutY="200.0" prefHeight="25.0" prefWidth="64.0" text="Notes">
+            <font>
+                <Font size="19.0" />
+            </font>
+        </Label>
+
+        <Button fx:id="doneButton" layoutX="264.0" layoutY="307.0" mnemonicParsing="false" onAction="#handleDoneAction" text="Done" />
+
+        <Label layoutX="11.0" layoutY="119.0" prefHeight="28.0" prefWidth="79.0" text="Location">
+            <font>
+                <Font size="19.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="31.0" layoutY="87.0" text="Title">
+            <font>
+                <Font size="18.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="286.0" layoutY="75.0" text="Date">
+            <font>
+                <Font size="16.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="323.0" layoutY="100.0" prefHeight="25.0" prefWidth="45.0" text="Hour" />
+        <Label layoutX="413.0" layoutY="105.0" prefHeight="17.0" prefWidth="45.0" text="Minute" />
+        <Label layoutX="491.0" layoutY="107.0" prefHeight="15.0" prefWidth="34.0" text="AM/PM">
+            <font>
+                <Font size="10.0" />
+            </font>
+        </Label>
+
+        <!-- MenuButtons: removed onAction from FXML -->
+        <MenuButton fx:id="hourMenuButton" layoutX="318.0" layoutY="127.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="64.0" text="Hour">
+            <items>
+                <MenuItem text="01" />
+                <MenuItem text="02" />
+                <MenuItem text="03" />
+                <MenuItem text="04" />
+                <MenuItem text="05" />
+                <MenuItem text="06" />
+                <MenuItem text="07" />
+                <MenuItem text="08" />
+                <MenuItem text="09" />
+                <MenuItem text="10" />
+                <MenuItem text="11" />
+                <MenuItem text="12" />
+            </items>
+        </MenuButton>
+
+        <MenuButton fx:id="minitMenuButton" layoutX="403.0" layoutY="127.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="72.0" text="Minute">
+            <items>
+                <!-- Minutes 00 to 59 -->
+                <MenuItem text="00" />
+                <MenuItem text="01" />
+                <MenuItem text="02" />
+                <MenuItem text="03" />
+                <MenuItem text="04" />
+                <MenuItem text="05" />
+                <MenuItem text="06" />
+                <MenuItem text="07" />
+                <MenuItem text="08" />
+                <MenuItem text="09" />
+                <MenuItem text="10" />
+                <MenuItem text="11" />
+                <MenuItem text="12" />
+                <MenuItem text="13" />
+                <MenuItem text="14" />
+                <MenuItem text="15" />
+                <MenuItem text="16" />
+                <MenuItem text="17" />
+                <MenuItem text="18" />
+                <MenuItem text="19" />
+                <MenuItem text="20" />
+                <MenuItem text="21" />
+                <MenuItem text="22" />
+                <MenuItem text="23" />
+                <MenuItem text="24" />
+                <MenuItem text="25" />
+                <MenuItem text="26" />
+                <MenuItem text="27" />
+                <MenuItem text="28" />
+                <MenuItem text="29" />
+                <MenuItem text="30" />
+                <MenuItem text="31" />
+                <MenuItem text="32" />
+                <MenuItem text="33" />
+                <MenuItem text="34" />
+                <MenuItem text="35" />
+                <MenuItem text="36" />
+                <MenuItem text="37" />
+                <MenuItem text="38" />
+                <MenuItem text="39" />
+                <MenuItem text="40" />
+                <MenuItem text="41" />
+                <MenuItem text="42" />
+                <MenuItem text="43" />
+                <MenuItem text="44" />
+                <MenuItem text="45" />
+                <MenuItem text="46" />
+                <MenuItem text="47" />
+                <MenuItem text="48" />
+                <MenuItem text="49" />
+                <MenuItem text="50" />
+                <MenuItem text="51" />
+                <MenuItem text="52" />
+                <MenuItem text="53" />
+                <MenuItem text="54" />
+                <MenuItem text="55" />
+                <MenuItem text="56" />
+                <MenuItem text="57" />
+                <MenuItem text="58" />
+                <MenuItem text="59" />
+            </items>
+        </MenuButton>
+
+        <MenuButton fx:id="ampmMenuButton" layoutX="485.0" layoutY="127.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="79.0" text="AM/PM">
+            <items>
+                <MenuItem text="AM" />
+                <MenuItem text="PM" />
+            </items>
+        </MenuButton>
+    </children>
+</AnchorPane>

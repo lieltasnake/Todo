@@ -1,0 +1,9 @@
+com\mycompany\doproject\LoginpageController.class
+com\mycompany\doproject\App.class
+com\mycompany\doproject\HomepageController.class
+module-info.class
+com\mycompany\doproject\NotesController.class
+com\mycompany\doproject\Task.class
+com\mycompany\doproject\databasetodo.class
+com\mycompany\doproject\ViewtaskController.class
+com\mycompany\doproject\InsertTaskController.class
